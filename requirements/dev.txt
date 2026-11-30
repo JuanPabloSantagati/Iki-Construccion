@@ -230,9 +230,6 @@ colorama==0.4.6 \
     # via
     #   -c requirements/base.txt
     #   -r requirements/base.in
-    #   build
-    #   pytest
-    #   qrcode
 cyclonedx-python-lib==11.12.0 \
     --hash=sha256:0e807521a921a5c3cb8ce1153f8a61d29eedfe76a46aac2796b7c6b573391a54 \
     --hash=sha256:16767c4039de90c04e9f03348f8f0ed4b8ff842eaa7eefcad3a95685f970dacf
@@ -261,9 +258,9 @@ django==5.2.19 \
     #   django-axes
     #   django-otp
     #   django-storages
-django-axes==9.0.0 \
-    --hash=sha256:863aef4563673c1e77bb3d21be1ba1d2612b0cf9d5365c27c9af9ae1c614c3c0 \
-    --hash=sha256:fb7b0322a09d8f090d5a980690cb5468dc1903d3d950f1968c4e067348d58059
+django-axes==9.1.0 \
+    --hash=sha256:45898b0ab88b8a429d8cca0fac72fd3b000bd53989a4ee41e62fa9350fea2045 \
+    --hash=sha256:cb28091b39a5d6d291ca049f2329f06f08c70dbba78627a42b59ae1e2defb906
     # via
     #   -c requirements/base.txt
     #   -r requirements/base.in
@@ -921,8 +918,6 @@ tzdata==2026.6 \
     # via
     #   -c requirements/base.txt
     #   -r requirements/base.in
-    #   django
-    #   psycopg
 urllib3==2.8.0 \
     --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
     --hash=sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
